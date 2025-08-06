@@ -1,1 +1,5 @@
-# Resume-Builder
+# Resume-Builder Web page
+
+- HTML
+- CSS
+- Python
